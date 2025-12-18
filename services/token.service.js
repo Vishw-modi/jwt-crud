@@ -1,12 +1,10 @@
-import jwt from jsonwebtoken;
+import { EXPIRESIN, SECRET } from "../config/jwt.js";
+import jwt from "jsonwebtoken";
 
-function generateToken(payload) {
-    return jwt.sign(payload, SECRET, {expiresIn: EXPIRESIN})
+export function generateToken(payload) {
+  return jwt.sign(payload, SECRET, { expiresIn: EXPIRESIN });
 }
 
-function verifyToken(token){
-    return jwt.verify(token,SECRET)
+export function verifyToken(token) {
+  return jwt.verify(token, SECRET);
 }
-
-module.exports = {generateToken, verifyToken}
-

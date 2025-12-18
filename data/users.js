@@ -1,4 +1,4 @@
-module.exports = [
+const users = [
   {
     id: 1,
     email: "vishw@test.com",
@@ -6,3 +6,5 @@ module.exports = [
     role: "user",
   },
 ];
+
+export default users;

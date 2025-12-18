@@ -1,4 +1,2 @@
-module.exports = {
-  SECRET: "super-secret-key",
-  EXPIRES_IN: "15m",
-};
+export const SECRET = "secret-key";
+export const EXPIRESIN = "10m";

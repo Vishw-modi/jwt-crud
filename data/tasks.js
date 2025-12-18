@@ -1,1 +1,3 @@
-module.exports = [];
+const tasks = [];
+
+export default tasks;
